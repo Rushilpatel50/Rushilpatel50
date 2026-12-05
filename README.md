@@ -119,13 +119,22 @@ Built an enterprise-inspired lab integrating GLPI for asset management, OpenVAS 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Rushilpatel50&show_icons=true&hide_border=true&bg_color=0D1117&title_color=93C5FD&icon_color=60A5FA&text_color=CBD5E1&rank_icon=github" />
+<!-- GitHub Profile Statistics -->
+<img height="165"
+src="https://github-stats-extended.vercel.app/api?username=Rushilpatel50&show_icons=true&hide_border=true&bg_color=0D1117&title_color=93C5FD&icon_color=60A5FA&text_color=CBD5E1"
+alt="GitHub Profile Statistics" />
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Rushilpatel50&hide_border=true&background=0D1117&ring=60A5FA&fire=60A5FA&currStreakLabel=93C5FD&sideLabels=CBD5E1&dates=94A3B8" />
+<!-- Contribution Streak -->
+<img height="165"
+src="https://github-readme-streak-stats.herokuapp.com/?user=Rushilpatel50&hide_border=true&background=0D1117&ring=60A5FA&fire=60A5FA&currStreakLabel=93C5FD&sideLabels=CBD5E1&dates=94A3B8"
+alt="GitHub Contribution Streak" />
 
-<br/>
+<br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rushilpatel50&bg_color=0D1117&color=CBD5E1&line=60A5FA&point=93C5FD&area=true&hide_border=true" />
+<!-- GitHub Activity Graph -->
+<img width="95%"
+src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Rushilpatel50&bg_color=0D1117&color=CBD5E1&line=60A5FA&point=93C5FD&area=true&hide_border=true"
+alt="GitHub Contribution Activity Graph" />
 
 </div>
 
