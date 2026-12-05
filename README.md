@@ -10,7 +10,7 @@
 
 ### About Me
 
-- 🎓 Pursuing **Int. B.Sc-M.Sc IT (Cyber Security & Digital Forensics)** at Monark University, Ahmedabad *(Expected 2027)*
+- 🎓 **B.Sc IT (Cyber Security & Digital Forensics)** at Monark University, Ahmedabad 
 - 🔴 Hands-on experience in **penetration testing**, **SIEM monitoring**, and **enterprise network security**
 - 🛠️ Built lab environments with **Wazuh**, **OpenVAS**, **Burp Suite**, **Metasploit**, **Suricata**, and **pfSense**
 - 📖 Currently preparing for **RHCSA (EX200)** certification
